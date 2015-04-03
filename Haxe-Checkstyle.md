@@ -53,7 +53,7 @@ var clr2 = 0xFFFFFF; //OK
 
 Checks indentation character (tab or space, default is tab).
 
-Configurable by setting `character` property to "tab" or "space".
+Configurable by setting `character` property to `"tab"` or `"space"`.
 
 ####LineLength
 
@@ -63,4 +63,89 @@ Configurable by setting `maxCharacters` property.
 
 ####ListenerName
 
-Checks listener function names.
+Checks that listener function names are prefixed with "on".
+
+Currently only works with `addEventListener`.
+
+```haxe
+addEventListener("click", onClick); //OK
+addEventListener("click", click); //AVOID
+```
+
+####MethodLength
+
+Maximum function length (default 50 lines).
+
+Configurable by setting `maxFunctionLines` property.
+
+####Naming
+
+Various checks on naming conventions.
+
+Configurable by setting `privateUnderscorePrefix` property if you prefer not to use `_` prefix for private variables and functions.
+
+####Override
+
+Checks if override is not the starting access modifier.
+
+```haxe
+public override function test() {} //AVOID
+override public function test() {} //OK
+```
+
+####PublicPrivate
+
+Check for explicit use of private in classes and public in interfaces/externs.
+
+In classes:
+```haxe
+private var _count:Int; //AVOID
+var _count:Int; //OK
+
+private function _test():Void {} //AVOID
+function _test() {} //OK
+```
+
+In interfaces/externs:
+```haxe
+public var count:Int; //AVOID
+var count:Int; //OK
+
+public function test():Void {} //AVOID
+function test() {} //OK
+```
+
+####Return
+
+Warns if Void is used for return or if return type is not specified when returning.
+
+```haxe
+function test():Void {} //AVOID
+function test() {} //OK
+
+function test() {
+    return;
+} //AVOID
+```
+
+####Spacing
+
+Spacing check on if statement and around operators.
+
+Configurable by setting `spaceIfCondition`, `spaceAroundBinop`, `spaceAroundBinop` properties.
+
+####TabForAligning
+
+Checks if there are any tabs in the middle of a line.
+
+####TODOComment
+
+Checks if there are any TODO's left in the code.
+
+####TrailingWhitespace
+
+Checks if there are any trailing white spaces.
+
+####VariableInitialisation
+
+Checks if the normal variables are initialised at class level.
