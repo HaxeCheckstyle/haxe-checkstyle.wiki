@@ -2,6 +2,20 @@
 
 Severity can be configured for each check. It can be set to **"INFO"**, **"WARNING"**, or **"ERROR"**.
 
+####Anonymous
+
+Anonymous type structures check.
+
+```haxe
+var test:{a:Int, b:Int}; //AVOID
+var test:TestType; //OK
+
+typedef TestType = {
+    var a:Int;
+    var b:Int;
+}
+```
+
 ####ArrayInstantiation
 
 Checks if the array is instantiated using [] and not with new.
