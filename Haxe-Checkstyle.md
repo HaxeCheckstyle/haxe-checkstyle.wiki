@@ -21,8 +21,8 @@ typedef TestType = {
 Checks if the array is instantiated using [] and not with new.
 
 ```haxe
-var arr1:Array = new Array(); //AVOID
-var arr2:Array = []; //OK
+var arr1:Array<Int> = new Array<Int>(); //AVOID
+var arr2:Array<Int> = []; //OK
 ```
 
 ####BlockFormat
