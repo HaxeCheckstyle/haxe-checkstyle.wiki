@@ -81,7 +81,7 @@ Checks that listener function names are prefixed with "on".
 
 Listeners to check are configurable by setting `listeners` array property.
 
-Default `listeners` are `addEventListener`, `addListener`, `on` and `once`.
+Default listeners are `addEventListener`, `addListener`, `on` and `once`.
 
 ```haxe
 addEventListener("click", onClick); //OK
