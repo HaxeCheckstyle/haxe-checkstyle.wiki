@@ -162,6 +162,15 @@ Checks if there are any TODO's left in the code.
 
 Checks if there are any trailing white spaces.
 
+####Type
+
+Checks if there are any class variables that doesn't have type.
+
+```haxe
+var _a = 1; //AVOID
+var _a:Int = 1; //OK
+```
+
 ####VariableInitialisation
 
 Checks if the normal variables are initialised at class level.
