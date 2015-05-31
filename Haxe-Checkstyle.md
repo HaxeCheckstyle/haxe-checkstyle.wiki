@@ -94,12 +94,6 @@ Maximum function length (default 50 lines).
 
 Configurable by setting `maxFunctionLines` property.
 
-####Naming
-
-Various checks on naming conventions.
-
-Configurable by setting `privateUnderscorePrefix` property if you prefer not to use `_` prefix for private variables and functions.
-
 ####Override
 
 Checks if override is not the starting access modifier.
